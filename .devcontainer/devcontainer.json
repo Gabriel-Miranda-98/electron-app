@@ -30,7 +30,7 @@
 			"username": "node"
 		},
 		"ghcr.io/stuartleeks/dev-container-features/shell-history:0": {},
-		"ghcr.io/devcontainers/features/node:1": {
+		"ghcr.io/devcontainers/features/node:2": {
 			"nodeGypDependencies": true,
 			"version": "lts",
 			"nvmVersion": "latest"
